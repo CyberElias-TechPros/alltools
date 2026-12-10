@@ -19,7 +19,7 @@ export const siteUrlIsPlaceholder = siteUrl.includes("example.com");
  * slot can never render an invented unit.
  */
 const adsenseClient =
-  process.env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() || "ca-pub-9124992249317290";
+  process.env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() || "ca-pub-9117572925263537";
 
 export const siteConfig = {
   name: "Toolz",
